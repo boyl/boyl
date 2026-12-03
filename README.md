@@ -26,14 +26,14 @@ Python Developer · Game Modding · Open Source
 
 | 排名 | 仓库 | 累计下载量 |
 | ---: | --- | ---: |
-| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 342 |
+| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 360 |
 | 2 | [tingyu](https://github.com/boyl/tingyu) | 197 |
 | 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 192 |
 | 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 128 |
 | 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 79 |
-| 6 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 62 |
+| 6 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 63 |
 | 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 40 |
-| 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 33 |
+| 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 35 |
 | 9 | [mhrise-hunter-blueprint](https://github.com/boyl/mhrise-hunter-blueprint) | 30 |
 | 10 | [mhrise-lihuo-sns-vfx](https://github.com/boyl/mhrise-lihuo-sns-vfx) | 27 |
 
