@@ -26,8 +26,8 @@ Python Developer · Game Modding · Open Source
 
 | 排名 | 仓库 | 累计下载量 |
 | ---: | --- | ---: |
-| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 365 |
-| 2 | [tingyu](https://github.com/boyl/tingyu) | 198 |
+| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 376 |
+| 2 | [tingyu](https://github.com/boyl/tingyu) | 200 |
 | 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 192 |
 | 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 133 |
 | 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 79 |
