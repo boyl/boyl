@@ -26,12 +26,12 @@ Python Developer · Game Modding · Open Source
 
 | 排名 | 仓库 | 累计下载量 |
 | ---: | --- | ---: |
-| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 376 |
+| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 400 |
 | 2 | [tingyu](https://github.com/boyl/tingyu) | 200 |
-| 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 192 |
-| 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 133 |
-| 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 79 |
-| 6 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 67 |
+| 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 193 |
+| 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 135 |
+| 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 80 |
+| 6 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 69 |
 | 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 40 |
 | 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 35 |
 | 9 | [mhrise-hunter-blueprint](https://github.com/boyl/mhrise-hunter-blueprint) | 30 |
