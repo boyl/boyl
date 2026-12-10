@@ -33,9 +33,9 @@ Python Developer · Game Modding · Open Source
 | 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 81 |
 | 6 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 71 |
 | 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 43 |
-| 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 35 |
+| 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 38 |
 | 9 | [mhrise-hunter-blueprint](https://github.com/boyl/mhrise-hunter-blueprint) | 30 |
-| 10 | [onimusha-achievement-tracker](https://github.com/boyl/onimusha-achievement-tracker) | 28 |
+| 10 | [onimusha-achievement-tracker](https://github.com/boyl/onimusha-achievement-tracker) | 29 |
 
 共统计 16 个有 Release 附件的公开仓库；数据来源：GitHub REST API。
 
