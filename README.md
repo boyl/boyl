@@ -26,14 +26,14 @@ Python Developer · Game Modding · Open Source
 
 | 排名 | 仓库 | 累计下载量 |
 | ---: | --- | ---: |
-| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 441 |
+| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 442 |
 | 2 | [tingyu](https://github.com/boyl/tingyu) | 200 |
 | 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 193 |
 | 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 148 |
 | 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 81 |
 | 6 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 71 |
-| 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 43 |
-| 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 39 |
+| 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 45 |
+| 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 40 |
 | 9 | [mhrise-hunter-blueprint](https://github.com/boyl/mhrise-hunter-blueprint) | 30 |
 | 10 | [onimusha-achievement-tracker](https://github.com/boyl/onimusha-achievement-tracker) | 29 |
 
