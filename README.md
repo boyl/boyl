@@ -29,11 +29,11 @@ Python Developer · Game Modding · Open Source
 | 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 488 |
 | 2 | [tingyu](https://github.com/boyl/tingyu) | 200 |
 | 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 195 |
-| 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 157 |
+| 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 158 |
 | 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 81 |
 | 6 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 74 |
-| 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 46 |
-| 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 43 |
+| 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 47 |
+| 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 45 |
 | 9 | [astral-forge](https://github.com/boyl/astral-forge) | 31 |
 | 10 | [mhrise-hunter-blueprint](https://github.com/boyl/mhrise-hunter-blueprint) | 30 |
 
