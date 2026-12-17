@@ -30,7 +30,7 @@ Python Developer · Game Modding · Open Source
 | 2 | [tingyu](https://github.com/boyl/tingyu) | 200 |
 | 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 195 |
 | 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 158 |
-| 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 81 |
+| 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 82 |
 | 6 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 74 |
 | 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 47 |
 | 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 45 |
