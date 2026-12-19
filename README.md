@@ -26,13 +26,13 @@ Python Developer · Game Modding · Open Source
 
 | 排名 | 仓库 | 累计下载量 |
 | ---: | --- | ---: |
-| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 506 |
+| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 509 |
 | 2 | [tingyu](https://github.com/boyl/tingyu) | 200 |
 | 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 196 |
 | 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 163 |
 | 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 82 |
 | 6 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 80 |
-| 7 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 47 |
+| 7 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 49 |
 | 8 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 47 |
 | 9 | [astral-forge](https://github.com/boyl/astral-forge) | 31 |
 | 10 | [mhrise-hunter-blueprint](https://github.com/boyl/mhrise-hunter-blueprint) | 30 |
