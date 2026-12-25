@@ -28,7 +28,7 @@ Python Developer · Game Modding · Open Source
 | ---: | --- | ---: |
 | 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 539 |
 | 2 | [tingyu](https://github.com/boyl/tingyu) | 201 |
-| 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 198 |
+| 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 199 |
 | 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 174 |
 | 5 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 82 |
 | 6 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 82 |
