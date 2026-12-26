@@ -26,12 +26,12 @@ Python Developer · Game Modding · Open Source
 
 | 排名 | 仓库 | 累计下载量 |
 | ---: | --- | ---: |
-| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 539 |
+| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 542 |
 | 2 | [tingyu](https://github.com/boyl/tingyu) | 201 |
 | 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 199 |
-| 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 174 |
-| 5 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 82 |
-| 6 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 82 |
+| 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 176 |
+| 5 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 85 |
+| 6 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 82 |
 | 7 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 52 |
 | 8 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 50 |
 | 9 | [astral-forge](https://github.com/boyl/astral-forge) | 35 |
