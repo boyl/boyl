@@ -33,7 +33,7 @@ Python Developer · Game Modding · Open Source
 | 5 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 91 |
 | 6 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 85 |
 | 7 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 52 |
-| 8 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 51 |
+| 8 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 52 |
 | 9 | [astral-forge](https://github.com/boyl/astral-forge) | 38 |
 | 10 | [onimusha-achievement-tracker](https://github.com/boyl/onimusha-achievement-tracker) | 32 |
 
