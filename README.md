@@ -29,12 +29,12 @@ Python Developer · Game Modding · Open Source
 | 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 553 |
 | 2 | [tingyu](https://github.com/boyl/tingyu) | 201 |
 | 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 200 |
-| 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 183 |
+| 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 185 |
 | 5 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 91 |
 | 6 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 85 |
 | 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 53 |
 | 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 52 |
-| 9 | [astral-forge](https://github.com/boyl/astral-forge) | 39 |
+| 9 | [astral-forge](https://github.com/boyl/astral-forge) | 40 |
 | 10 | [onimusha-achievement-tracker](https://github.com/boyl/onimusha-achievement-tracker) | 32 |
 
 共统计 16 个有 Release 附件的公开仓库；数据来源：GitHub REST API。
