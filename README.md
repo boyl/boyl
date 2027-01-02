@@ -26,13 +26,13 @@ Python Developer · Game Modding · Open Source
 
 | 排名 | 仓库 | 累计下载量 |
 | ---: | --- | ---: |
-| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 561 |
+| 1 | [kingdom-advisor](https://github.com/boyl/kingdom-advisor) | 563 |
 | 2 | [tingyu](https://github.com/boyl/tingyu) | 201 |
 | 3 | [isaac-chinese-console](https://github.com/boyl/isaac-chinese-console) | 200 |
-| 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 187 |
+| 4 | [phantom-blade-zero-map-guide](https://github.com/boyl/phantom-blade-zero-map-guide) | 188 |
 | 5 | [astral-ascent-bd-mod](https://github.com/boyl/astral-ascent-bd-mod) | 96 |
-| 6 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 85 |
-| 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 54 |
+| 6 | [isaac-console-mod](https://github.com/boyl/isaac-console-mod) | 86 |
+| 7 | [phantom-blade-zero-free-traversal](https://github.com/boyl/phantom-blade-zero-free-traversal) | 57 |
 | 8 | [onimusha-auto-issen](https://github.com/boyl/onimusha-auto-issen) | 52 |
 | 9 | [astral-forge](https://github.com/boyl/astral-forge) | 42 |
 | 10 | [onimusha-achievement-tracker](https://github.com/boyl/onimusha-achievement-tracker) | 33 |
